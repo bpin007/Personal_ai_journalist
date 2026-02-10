@@ -1,0 +1,28 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+streamlit = "*"
+fastapi = "*"
+pydantic = "*"
+openai = "*"
+langchain = "*"
+langchain-core = "*"
+langchain-openai = "*"
+langchain-anthropic = "*"
+beautifulsoup4 = "*"
+dotenv = "*"
+langchain-ollama = "*"
+aiolimiter = "*"
+mcp = "*"
+langchain-mcp-adapters = "*"
+elevenlabs = "*"
+gtts = "*"
+feedparser = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13.12"
